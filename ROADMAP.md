@@ -3,7 +3,7 @@
 Ideas for future updates. Tick a box when it ships, and add new ideas at the bottom.
 
 - [x] 1.0.0: route 1-300, monsters for each material, materials of the zone, gear and where to get it, monster tooltips, rank reminders, minimap button, settings page.
-- [ ] Test version 1.0.0 in game.
+- [x] Test version 1.0.0 in game.
 - [ ] Sources of Fel Leather and Fel Hide outside the monsters already listed, when Wowhead has more records.
 - [ ] Update the route whenever Wowhead's Skinning guide changes (it stops at 225 for now).
 
@@ -14,6 +14,6 @@ Ideas for future updates. Tick a box when it ships, and add new ideas at the bot
 Idées pour les prochaines mises à jour. Coche une case quand c'est sorti, et ajoute les nouvelles idées en bas.
 
 - [x] 1.0.0 : route 1-300, monstres pour chaque composant, composants de la zone, équipement et où le trouver, infobulles des monstres, rappel des rangs, bouton de la minicarte, page de réglages.
-- [ ] Tester la version 1.0.0 en jeu.
+- [x] Tester la version 1.0.0 en jeu.
 - [ ] Sources du Gangrecuir et de la Gangrepeau en dehors des monstres déjà listés, quand Wowhead aura plus de relevés.
 - [ ] Mettre la route à jour quand le guide Wowhead du Dépeçage change (il s'arrête à 225 pour l'instant).
