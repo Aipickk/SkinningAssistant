@@ -2,7 +2,6 @@
 
 ## 1.0.0
 
-English:
 - First version: route from 1 to 300 with the highest monster level you can skin, the levels that give points most often and good monsters to skin in each zone of the step.
 - Your knife and the next skinning upgrade for your level, with where to get them.
 - Reminder to train the next rank, with the Skinning trainers of your faction.
@@ -12,7 +11,12 @@ English:
 - Monster tooltips: what a monster gives when skinned and the skill needed (972 monsters).
 - Opens next to the profession window on its Skinning tab, minimap button, settings page, English and French.
 
-Français :
+---
+
+# Journal des modifications
+
+## 1.0.0
+
 - Première version : route de 1 à 300 avec le niveau de monstre le plus haut que tu peux dépecer, les niveaux qui donnent le plus souvent des points et de bons monstres à dépecer dans chaque zone de l'étape.
 - Ton couteau et la prochaine amélioration de dépeçage pour ton niveau, avec où les trouver.
 - Rappel pour apprendre le rang suivant, avec les maîtres de Dépeçage de ta faction.
