@@ -165,14 +165,14 @@ local function MaterialRow(parent, width)
 end
 
 -- Short line under a skinning item: bonus, level, where to get it.
-local function GearSubText(entry, withSource)
+local function GearSubText(entry, withSource, short)
     local parts = {}
     if entry.boost and entry.boost > 0 then
         parts[#parts + 1] = string.format(L["BOOST"], entry.boost)
     end
     if entry.kind == "enchant" then
         parts[#parts + 1] = string.format(L["ENCHANT_NOTE"], entry.boost >= 10 and 250 or 200)
-    elseif entry.kind == "tool" and entry.item ~= 7005 then
+    elseif entry.kind == "tool" and entry.item ~= 7005 and not short then
         parts[#parts + 1] = L["SERVES_AS_KNIFE"]
     end
     if entry.min then
@@ -308,6 +308,11 @@ local function BuildShell()
     ui.skillBar:SetWidth(INNER)
     ui.skillText = Text(ui.skillBar, "GameFontHighlightSmall", C.text)
     ui.skillText:SetPoint("CENTER")
+    -- Outlined, so it stays readable over the filled part of the bar.
+    local skillFont, skillSize = ui.skillText:GetFont()
+    if skillFont then
+        ui.skillText:SetFont(skillFont, skillSize, "OUTLINE")
+    end
 
     -- Rank banner (shown only when a new rank can be trained)
     ui.banner = Box(frame, C.banner, C.skillBar)
@@ -443,14 +448,14 @@ local function RefreshGearCard(skill)
     local shown = {}
     local tool = ns.BestTool()
     if tool then
-        local sub = GearSubText(tool)
+        local sub = GearSubText(tool, false, true)
         shown[#shown + 1] = { tool, L["YOUR_TOOL"] .. (sub ~= "" and (" - " .. sub) or "") }
     else
         shown[#shown + 1] = { ns.SKIN_ITEMS[1], L["NEED_KNIFE"] }
     end
     local upgrade = ns.NextUpgrade()
     if upgrade then
-        shown[#shown + 1] = { upgrade, L["NEXT_UPGRADE"] .. " - " .. GearSubText(upgrade) }
+        shown[#shown + 1] = { upgrade, L["NEXT_UPGRADE"] .. " - " .. GearSubText(upgrade, false, true) }
     end
     for i, row in ipairs(ui.gearRows) do
         local e = shown[i]
@@ -762,7 +767,7 @@ local function BuildZonePage()
     ui.zoneDrop = drop
 
     -- The list itself, above everything else in the window.
-    local menu = Box(page, C.header, C.border)
+    local menu = Box(page, C.menu or C.bg, C.border) -- opaque: the list covers the page
     menu:SetFrameStrata("DIALOG")
     menu:SetPoint("TOPLEFT", drop, "BOTTOMLEFT", 0, -2)
     menu:SetWidth(width - 70)

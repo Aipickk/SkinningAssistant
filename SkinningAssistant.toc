@@ -4,7 +4,7 @@
 ## Notes: Shows where to skin from 1 to 300, which monsters give each leather, hide and scale with their zone, level and chance, what you can skin in your zone, your knife and the best skinning gear, and what a monster gives in its tooltip.
 ## Notes-frFR: Affiche où dépecer de 1 à 300, quels monstres donnent chaque cuir, peau et écaille avec leur zone, leur niveau et leur chance, ce que tu peux dépecer dans ta zone, ton couteau et le meilleur équipement de dépeçage, et ce qu'un monstre donne dans son infobulle.
 ## Author: Aipickk
-## Version: 1.1.0
+## Version: 1.1.1
 ## Category: Professions
 ## Category-frFR: Métiers
 ## IconTexture: Interface\AddOns\SkinningAssistant\Media\Logo
