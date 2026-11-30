@@ -43,6 +43,10 @@
 
 MIT. Made by Aipickk.
 
+## Fonts
+
+The window uses Alegreya SC and Spectral, under the SIL Open Font License (license files in Media/Fonts).
+
 ---
 
 # Assistant Dépeçage
@@ -89,3 +93,7 @@ MIT. Made by Aipickk.
 ## Licence
 
 MIT. Fait par Aipickk.
+
+## Polices
+
+La fenêtre utilise Alegreya SC et Spectral, sous licence SIL Open Font License (fichiers de licence dans Media/Fonts).

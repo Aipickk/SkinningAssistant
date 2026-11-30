@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- New look, "Stretched Hide": tan hide with a stitched border, so the window can be recognised at a glance.
+- New fonts: Alegreya SC for titles and Spectral for text (SIL Open Font License, in Media\Fonts). If the game can't load them, it keeps its own font.
+- Cards are now dark with light text, so every item name stays easy to read on the hide.
+
 ## 1.0.0
 
 - First version: route from 1 to 300 with the highest monster level you can skin, the levels that give points most often and good monsters to skin in each zone of the step.
@@ -14,6 +20,12 @@
 ---
 
 # Journal des modifications
+
+## 1.1.0
+
+- Nouvelle apparence, « Peau tendue » : peau tannée avec une bordure cousue, pour reconnaître la fenêtre au premier coup d'œil.
+- Nouvelles polices : Alegreya SC pour les titres et Spectral pour le texte (licence SIL Open Font License, dans Media\Fonts). Si le jeu ne peut pas les charger, il garde sa propre police.
+- Les cadres sont maintenant sombres avec un texte clair, pour que chaque nom d'objet reste lisible sur la peau.
 
 ## 1.0.0
 
