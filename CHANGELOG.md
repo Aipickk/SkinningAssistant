@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3
+
+- French client: the names of vendors, trainers, monsters, quests and containers are now in French ("Wunna Sombre-Crin", "Helene Tannepeau"). Names WoW Forever added since Classic stay in English for now.
+
 ## 1.1.2
 
 - Long item names ("Formula: Enchant Gloves - Advanced Skinning") go on two lines instead of being cut.
