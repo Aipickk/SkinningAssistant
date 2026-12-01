@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5
+
+- Route: Un'Goro Crater now also shows from 275 to 300, first in the list. Its raptors in the east (250-300) and its dinosaurs in the northwest (from 280) still give points up to 300, as WoW-Professions' Forever guide now advises.
+
 ## 1.1.4
 
 - French client: the names WoW Forever added since Classic (vendors, trainers, monsters and quests) are now in French too, from Wowhead's French WoW Forever pages.
@@ -45,6 +49,18 @@
 ---
 
 # Journal des modifications
+
+## 1.1.5
+
+- Route : le cratère d'Un'Goro apparaît aussi de 275 à 300, en tête de liste. Ses raptors à l'est (250-300) et ses dinosaures au nord-ouest (dès 280) donnent encore des points jusqu'à 300, comme le conseille maintenant le guide Forever de WoW-Professions.
+
+## 1.1.4
+
+- Client français : les noms ajoutés par WoW Forever depuis Classic (vendeurs, maîtres, monstres et quêtes) sont aussi en français, d'après les pages françaises de Wowhead pour WoW Forever.
+
+## 1.1.3
+
+- Client français : les noms des vendeurs, maîtres, monstres, quêtes et coffres sont maintenant en français (« Wunna Sombre-Crin », « Helene Tannepeau »). Les noms ajoutés par WoW Forever depuis Classic restent en anglais pour l'instant.
 
 ## 1.1.2
 

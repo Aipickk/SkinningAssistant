@@ -10,7 +10,9 @@ ns.N = N
 
 -- Leveling route from 1 to 300. Steps 1 to 225 follow Wowhead's Skinning
 -- guide for WoW Forever; the zones from 225 to 300 (and Riverglades) come
--- from Wowhead's skinning records (29 November 2026). Skinning skill rises
+-- from Wowhead's skinning records (29 November 2026), checked against
+-- WoW-Professions' Forever guide (1 December 2026: Un'Goro Crater from 250
+-- to 300, its dinosaurs from 280). Skinning skill rises
 -- by skinning monsters close to the highest level you can skin.
 --   min, max : skill range of the step
 --   zones    : area IDs where to skin, by faction (A, H) and for everyone (N)
@@ -30,7 +32,7 @@ ns.STEPS = {
     { min = 250, max = 275, leather = 4304,
       zones = { N = { 490, 361 } } },
     { min = 275, max = 300, leather = 8170,
-      zones = { N = { 618, 1377, 139, 616 } } },
+      zones = { N = { 490, 618, 1377, 139, 616 } } },
 }
 
 -- Ranks, all taught by every Skinning trainer except the junior ones

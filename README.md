@@ -35,7 +35,7 @@
 ## Notes
 
 - The bank is only counted after you have opened it once in the session.
-- The route follows Wowhead's Skinning guide for WoW Forever from 1 to 225; from 225 to 300 (and Riverglades) the zones come from Wowhead's skinning records (29 November 2026).
+- The route follows Wowhead's Skinning guide for WoW Forever from 1 to 225; from 225 to 300 (and Riverglades) the zones come from Wowhead's skinning records (29 November 2026), checked against WoW-Professions' Forever guide (1 December 2026).
 - The skill needed to skin a monster: 1 up to level 10, (level - 10) x 10 from level 11 to 20, level x 5 from level 21.
 - The monsters and chances come from the "Skinned from" tab of Wowhead's WoW Forever item pages (29 November 2026). Only monsters with enough records are shown, so the chances are reliable.
 
@@ -90,7 +90,7 @@ The window uses Alegreya SC and Spectral, under the SIL Open Font License (licen
 ## Remarques
 
 - La banque n'est comptée qu'après l'avoir ouverte une fois dans la session.
-- La route suit le guide du Dépeçage de Wowhead pour WoW Forever de 1 à 225 ; de 225 à 300 (et les Rives Claires) les zones viennent des relevés de dépeçage de Wowhead (29 novembre 2026).
+- La route suit le guide du Dépeçage de Wowhead pour WoW Forever de 1 à 225 ; de 225 à 300 (et les Rives Claires) les zones viennent des relevés de dépeçage de Wowhead (29 novembre 2026), comparés au guide Forever de WoW-Professions (1er décembre 2026).
 - La compétence requise pour dépecer un monstre : 1 jusqu'au niveau 10, (niveau - 10) x 10 du niveau 11 au 20, niveau x 5 à partir du niveau 21.
 - Les monstres et les chances viennent de l'onglet « Dépecé sur » des pages d'objets WoW Forever de Wowhead (29 novembre 2026). Seuls les monstres avec assez de relevés sont affichés, pour que les chances soient fiables.
 
