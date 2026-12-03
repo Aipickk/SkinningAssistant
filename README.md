@@ -4,7 +4,7 @@
 
 ## Features
 
-- Detects your Skinning skill and shows the current step of the route: where to skin for your faction and how many points are left.
+- Detects your Skinning skill and shows the current step of the route: where to skin for your faction, where to go inside the zone from 225 to 300, and how many points are left.
 - Tells you the highest monster level you can skin, the levels that give points most often, and good monsters to skin in the zones of the step, with their level.
 - Shows your effective skill (your skill plus the bonus of your gear) when you have a bonus.
 - **Your skinning gear**: your knife (or the Skinning Knife to buy if you have none) and the next upgrade you can get at your level, with where to get it.
@@ -35,7 +35,7 @@
 ## Notes
 
 - The bank is only counted after you have opened it once in the session.
-- The route follows Wowhead's Skinning guide for WoW Forever from 1 to 225; from 225 to 300 (and Riverglades) the zones come from Wowhead's skinning records (29 November 2026), checked against WoW-Professions' Forever guide (1 December 2026).
+- The route follows Wowhead's Skinning guide for WoW Forever from 1 to 225; from 225 to 300 (and Riverglades) the zones come from Wowhead's skinning records (29 November 2026), checked against WoW-Professions' Forever guide (3 December 2026), which also gives the spots inside Feralas and Un'Goro Crater.
 - The skill needed to skin a monster: 1 up to level 10, (level - 10) x 10 from level 11 to 20, level x 5 from level 21.
 - The monsters and chances come from the "Skinned from" tab of Wowhead's WoW Forever item pages (29 November 2026). Only monsters with enough records are shown, so the chances are reliable.
 
@@ -59,7 +59,7 @@ The window uses Alegreya SC and Spectral, under the SIL Open Font License (licen
 
 ## Fonctions
 
-- Détecte ta compétence de Dépeçage et affiche l'étape actuelle de la route : où dépecer selon ta faction et combien de points il reste.
+- Détecte ta compétence de Dépeçage et affiche l'étape actuelle de la route : où dépecer selon ta faction, où aller dans la zone de 225 à 300, et combien de points il reste.
 - Te dit le niveau de monstre le plus haut que tu peux dépecer, les niveaux qui donnent le plus souvent des points, et de bons monstres à dépecer dans les zones de l'étape, avec leur niveau.
 - Affiche ta compétence effective (ta compétence plus le bonus de ton équipement) quand tu as un bonus.
 - **Ton équipement de dépeçage** : ton couteau (ou le Couteau à dépecer à acheter si tu n'en as pas) et la prochaine amélioration que tu peux obtenir à ton niveau, avec où la trouver.
@@ -90,7 +90,7 @@ The window uses Alegreya SC and Spectral, under the SIL Open Font License (licen
 ## Remarques
 
 - La banque n'est comptée qu'après l'avoir ouverte une fois dans la session.
-- La route suit le guide du Dépeçage de Wowhead pour WoW Forever de 1 à 225 ; de 225 à 300 (et les Rives Claires) les zones viennent des relevés de dépeçage de Wowhead (29 novembre 2026), comparés au guide Forever de WoW-Professions (1er décembre 2026).
+- La route suit le guide du Dépeçage de Wowhead pour WoW Forever de 1 à 225 ; de 225 à 300 (et les Rives Claires) les zones viennent des relevés de dépeçage de Wowhead (29 novembre 2026), comparés au guide Forever de WoW-Professions (3 décembre 2026), qui donne aussi les endroits dans Féralas et le cratère d'Un'Goro.
 - La compétence requise pour dépecer un monstre : 1 jusqu'au niveau 10, (niveau - 10) x 10 du niveau 11 au 20, niveau x 5 à partir du niveau 21.
 - Les monstres et les chances viennent de l'onglet « Dépecé sur » des pages d'objets WoW Forever de Wowhead (29 novembre 2026). Seuls les monstres avec assez de relevés sont affichés, pour que les chances soient fiables.
 

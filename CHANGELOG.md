@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.6
+
+- Step tab, from 225: a new "Where to go" part tells where to skin inside the zone, from WoW-Professions' Forever guide (3 December 2026). It takes the place of the "Good monsters here" line for those steps.
+- 225-250: Feralas comes first. Skin the yetis in the cave of Feral Scar Vale (south of Feralas), and the hippogryphs south of the cave while the yetis respawn.
+- 250-300: the raptors in the eastern part of Un'Goro Crater, and from 280 the Elder Diemetradons and Frenzied Pterrordaxes in the northwest.
+
 ## 1.1.5
 
 - Route: Un'Goro Crater now also shows from 275 to 300, first in the list. Its raptors in the east (250-300) and its dinosaurs in the northwest (from 280) still give points up to 300, as WoW-Professions' Forever guide now advises.

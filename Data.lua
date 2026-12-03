@@ -18,6 +18,9 @@ ns.N = N
 --   zones    : area IDs where to skin, by faction (A, H) and for everyone (N)
 --   label    : text key used before the zone list
 --   leather  : main material of the step (used for the step icon)
+--   spots    : where to go inside the zones, from WoW-Professions' Forever
+--              guide (3 December 2026): text key, zone (area ID) and the
+--              monsters (NPC IDs) to skin there
 ns.STEPS = {
     { min = 1,   max = 75,  label = "ZONES_STARTER", leather = 2934,
       zones = { A = { 12, 1, 141 }, H = { 14, 215, 85 }, N = { 16593 } } },
@@ -28,11 +31,22 @@ ns.STEPS = {
     { min = 175, max = 225, leather = 4234,
       zones = { N = { 45, 33, 400, 16591 } } },
     { min = 225, max = 250, leather = 4304,
-      zones = { N = { 440, 47, 357 } } },
+      zones = { N = { 357, 440, 47 } },
+      spots = {
+          { key = "SPOT_FERAL_CAVE",  zone = 357, mobs = { 5292, 5295, 5293 } },
+          { key = "SPOT_FERAL_HIPPO", zone = 357, mobs = { 5300, 5304, 5305 } },
+      } },
     { min = 250, max = 275, leather = 4304,
-      zones = { N = { 490, 361 } } },
+      zones = { N = { 490, 361 } },
+      spots = {
+          { key = "SPOT_UNGORO_RAPTORS", zone = 490, mobs = { 6505, 6506, 6508 } },
+      } },
     { min = 275, max = 300, leather = 8170,
-      zones = { N = { 490, 618, 1377, 139, 616 } } },
+      zones = { N = { 490, 618, 1377, 139, 616 } },
+      spots = {
+          { key = "SPOT_UNGORO_RAPTORS", zone = 490, mobs = { 6505, 6506, 6508 } },
+          { key = "SPOT_UNGORO_DINOS",   zone = 490, mobs = { 9164, 9167 } },
+      } },
 }
 
 -- Ranks, all taught by every Skinning trainer except the junior ones

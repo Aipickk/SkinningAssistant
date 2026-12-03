@@ -343,6 +343,20 @@ function ns.StepMobs(step, effective, max)
     return parts
 end
 
+-- Where to go inside the zones of a step: one line per spot, with the
+-- zone name and the monsters in the player's language.
+function ns.StepSpots(step)
+    local lines = {}
+    for _, spot in ipairs(step.spots or {}) do
+        local names = {}
+        for _, npcID in ipairs(spot.mobs or {}) do
+            names[#names + 1] = ns.MobName(npcID)
+        end
+        lines[#lines + 1] = string.format(ns.L[spot.key], ns.ZoneName(spot.zone) or "", table.concat(names, ", "))
+    end
+    return lines
+end
+
 -- Area ID of the zone the player is in, if we have skinning data for it.
 function ns.CurrentSkinZone()
     local names = {}

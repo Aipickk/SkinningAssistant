@@ -526,9 +526,19 @@ local function RefreshStepPage(skill, bonus)
     end
     lines[#lines + 1] = string.format(L["MAX_LEVEL"], high)
     lines[#lines + 1] = string.format(L["BEST_LEVELS"], low, high)
-    local mobs = ns.StepMobs(step, effective, 4)
-    if #mobs > 0 then
-        lines[#lines + 1] = string.format(L["GOOD_MOBS"], table.concat(mobs, ", "))
+    -- Where to go inside the zone when the guide says it; otherwise good
+    -- monsters of the step's zones.
+    local spots = ns.StepSpots(step)
+    if #spots > 0 then
+        lines[#lines + 1] = L["SPOTS_TITLE"]
+        for _, spot in ipairs(spots) do
+            lines[#lines + 1] = "- " .. spot
+        end
+    else
+        local mobs = ns.StepMobs(step, effective, 4)
+        if #mobs > 0 then
+            lines[#lines + 1] = string.format(L["GOOD_MOBS"], table.concat(mobs, ", "))
+        end
     end
     ui.stepInfo:SetText(table.concat(lines, "\n"))
     ui.stepCard:SetHeight(26 + headHeight + 10 + 6 + 8 + ui.stepInfo:GetStringHeight() + 12)
