@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.7
+
+- Gear tab: new Camp Chair (Skinning 20), the Skinning camp object of Forever, taught by Skinning trainers (not the junior ones) or by the quest Camping 101: Skinning of your starting zone.
+
 ## 1.1.6
 
 - Step tab, from 225: a new "Where to go" part tells where to skin inside the zone, from WoW-Professions' Forever guide (3 December 2026). It takes the place of the "Good monsters here" line for those steps.
@@ -55,6 +59,10 @@
 ---
 
 # Journal des modifications
+
+## 1.1.7
+
+- Onglet Équipement : nouvelle Chaise de camp (Dépeçage 20), l'objet de camp du Dépeçage de Forever, apprise chez les maîtres de Dépeçage (pas les apprentis) ou par la quête Introduction au camping : le dépeçage de ta zone de départ.
 
 ## 1.1.5
 

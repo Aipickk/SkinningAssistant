@@ -35,6 +35,10 @@ local data = {
     }, dropCount = 6 },
     -- Formula: Enchant Gloves - Advanced Skinning (Enchanting 250).
     [249516] = { drops = { { N("Spitelash Myrmidon", "Myrmidon Fouette-bile"), { 16 }, "50-51" } } },
+    -- Camp Chair (Skinning 20): taught by every Skinning trainer except the
+    -- junior ones, and by the quest Camping 101: Skinning of each starting
+    -- zone (Wowhead, 9 December 2026).
+    [279979] = { note = "FROM_TRAINER" },
     -- Blueprint: Field Guide (Skinning 140), 5.9%.
     [273098] = { drops = { { N("Lady Anacondra", "Dame Anacondra"), { 718 }, "20" } } },
     -- Blueprint: Trapper's Workbench (Skinning 300).

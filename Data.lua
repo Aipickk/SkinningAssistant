@@ -97,6 +97,7 @@ ns.SKIN_ITEMS = {
     { item = 12709,  kind = "tool",    boost = 10, level = 58 },             -- Pip's Skinner
     { item = 11166,  kind = "enchant", boost = 5,  level = 1, enchant = 13698 },    -- Formula: Enchant Gloves - Skinning
     { item = 249516, kind = "enchant", boost = 10, level = 1, enchant = 1248528 },  -- Formula: Enchant Gloves - Advanced Skinning
+    { item = 279979, kind = "camp",    min = 20 },  -- Camp Chair
     { item = 273098, kind = "camp",    min = 140 }, -- Blueprint: Field Guide
     { item = 273109, kind = "camp",    min = 300 }, -- Blueprint: Trapper's Workbench
 }
