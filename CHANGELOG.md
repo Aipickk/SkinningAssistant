@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.8
+
+- Fix: the first time you opened the window after logging in, some of its texts could stay empty until a /reload. The window's fonts now load as soon as you log in, and its texts are written again once the fonts are ready.
+
 ## 1.1.7
 
 - Gear tab: new Camp Chair (Skinning 20), the Skinning camp object of Forever, taught by Skinning trainers (not the junior ones) or by the quest Camping 101: Skinning of your starting zone.
