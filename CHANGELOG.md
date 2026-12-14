@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.10
+
+- Where to skin: the Frayfeather Patriarch now also shows with the hippogryphs of Feralas (225-250), and the Ravasaur Hunter with the raptors of eastern Un'Goro Crater (250-300), as in WoW-Professions' Forever Skinning guide.
+
 ## 1.1.9
 
 - Fix: some texts of the window still stayed empty the first time it opened after launching the game. The window now switches its texts to the game's font for an instant and back to its own font, which makes the game draw them (tested in game).
